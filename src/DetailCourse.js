@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { Container, Card, Table, Badge, Accordion, ListGroup,Col,Row } from 'react-bootstrap';
+import { Container, Card, Col, Row } from 'react-bootstrap';
 import { fetchCourseById } from './courseAPI';
 
 export default function DetailCourse() {
@@ -46,10 +46,6 @@ export default function DetailCourse() {
 
   return (
     <Container className="py-4">
-      <h2 className="fw-bold m-0"></h2>
-      <Link to="/courses" className="btn btn-secondary">
-          &larr; Back
-        </Link>
       <div className="d-flex justify-content-between align-items-center mb-4">
         <h2 className="fw-bold m-0">Delete questions {courseDetail.code}</h2>
         <Link to="/courses" className="btn btn-secondary">
